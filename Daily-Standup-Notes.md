@@ -11,9 +11,9 @@
 * Roadblocks: STILL need to review notes while creating my project   
 
 ## Friday, June 24
-* Yesterday:
-* Today:
-* Roadblocks:
+* Yesterday: Designed and created initial 'employees' table, simple login feature
+* Today: Either add more methods for employees, or start on reimbursements table
+* Roadblocks: Indecision about where to head next
 
 # Week 2
 
