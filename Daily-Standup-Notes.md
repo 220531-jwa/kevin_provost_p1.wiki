@@ -18,9 +18,9 @@
 # Week 2
 
 ## Monday, June 27
-* Yesterday:
-* Today:
-* Roadblocks:
+* Yesterday: Creating necessary methods
+* Today: Research enums or sessions
+* Roadblocks: Haven't started testing, & my code is not DRY
 
 ## Tuesday, June 28
 * Yesterday:
