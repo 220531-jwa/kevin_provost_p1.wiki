@@ -23,9 +23,9 @@
 * Roadblocks: Haven't started testing, & my code is not DRY
 
 ## Tuesday, June 28
-* Yesterday:
-* Today:
-* Roadblocks:
+* Yesterday: Fixed Date issues
+* Today: Add ManagerLanding JS outputs
+* Roadblocks: Learning while implementing at the same time
 
 ## Wednesday, June 29
 * Yesterday:
