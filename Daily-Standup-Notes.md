@@ -28,9 +28,9 @@
 * Roadblocks: Learning while implementing at the same time
 
 ## Wednesday, June 29
-* Yesterday:
-* Today:
-* Roadblocks:
+* Yesterday: Removing some duplicate code
+* Today: Still working on data output
+* Roadblocks: Not very proficient in front-end
 
 ## Thursday, June 30
 * Yesterday:
