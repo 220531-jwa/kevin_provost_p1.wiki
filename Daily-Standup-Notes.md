@@ -29,13 +29,13 @@
 
 ## Wednesday, June 29
 * Yesterday: Removing some duplicate code
-* Today: Still working on data output
+* Today: Still working on getting data to output on html
 * Roadblocks: Not very proficient in front-end
 
 ## Thursday, June 30
-* Yesterday:
-* Today:
-* Roadblocks:
+* Yesterday: Got fetch requests for managers to display properly, but doesn't remove them yet
+* Today: Work on employee front end
+* Roadblocks: TESTING
 
 ## Friday, July 1
 * Yesterday:
