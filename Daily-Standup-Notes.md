@@ -38,9 +38,9 @@
 * Roadblocks: TESTING
 
 ## Friday, July 1
-* Yesterday:
-* Today:
-* Roadblocks:
+* Yesterday: Little bit of front end
+* Today: Patch request implementation
+* Roadblocks: CSS and testing
 
 # Week 3
 
