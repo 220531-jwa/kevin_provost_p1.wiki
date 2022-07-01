@@ -39,7 +39,7 @@
 
 ## Friday, July 1
 * Yesterday: Little bit of front end
-* Today: Patch request implementation
+* Today: Patch request implementation, business logic
 * Roadblocks: CSS and testing
 
 # Week 3
